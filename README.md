@@ -57,7 +57,7 @@ docker compose version
 ## 📥 Clone Repository
 
 ```bash
-git clone https://github.com/your-username/jenkins-docker.git
+git clone https://github.com/rameshwar8767/Jenkins-Docker.git
 
 cd jenkins-docker
 ```
